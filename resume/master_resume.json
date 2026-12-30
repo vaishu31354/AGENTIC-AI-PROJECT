@@ -1,0 +1,219 @@
+{
+  "personal": {
+    "name": "Rohith Singh",
+    "location": "Hyderabad, India",
+    "phone": "+91 76719 48680",
+    "email": "rohitsingh767194@gmail.com",
+    "linkedin": "linkedin.com/in/rohithsing",
+    "github": "github.com/rohithsing"
+  },
+  "summary": "Associate Software Engineer / Data Analyst / Cloud Associate candidate and final-year B.Tech Computer Science (AI & ML) student (2027 passout). Possesses foundational expertise in Java, Python, SDLC, RESTful APIs, and Docker. Demonstrates strong hands-on skills in data cleaning, predictive modeling, AI/ML pipeline development, and version control (Git) within Agile project setup environments.",
+  "education": [
+    {
+      "institution": "KG Reddy College of Engineering & Technology (KGRCET)",
+      "location": "Hyderabad, India",
+      "degree": "B.Tech in Computer Science Engineering (AI & ML) | CGPA: 7.83",
+      "dates": "Expected May 2027",
+      "bullets": [
+        "Relevant Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Machine Learning, Deep Learning, Software Engineering Principles."
+      ]
+    },
+    {
+      "institution": "Sree Tapasya Junior College",
+      "location": "Hyderabad, India",
+      "degree": "Intermediate (MPC) | Aggregate: 92.6%",
+      "dates": "2021 - 2023",
+      "bullets": []
+    }
+  ],
+  "experience": [
+    {
+      "company": "IEEE CCIC 2026 (International Conference)",
+      "location": "Hyderabad, India",
+      "title": "Research Author -- Automated Machine Learning Pipelines",
+      "dates": "Feb 2026",
+      "bullets": [
+        "Engineered a production ML pipeline using XGBoost and SMOTE, achieving 89.54% test accuracy.",
+        "Performed data cleaning, feature selection, and hyperparameter tuning following clean SDLC coding standards.",
+        "Authored and presented original technical methodology at an IEEE-sponsored international conference."
+      ],
+      "keywords": [
+        "ML pipeline",
+        "XGBoost",
+        "SMOTE",
+        "SDLC",
+        "research",
+        "IEEE",
+        "hyperparameter tuning"
+      ]
+    },
+    {
+      "company": "IBM SkillsBuild (CSRBOX)",
+      "location": "Remote",
+      "title": "Artificial Intelligence Intern",
+      "dates": "Jul 2024 - Aug 2024",
+      "bullets": [
+        "Developed and tested an intelligent chatbot system covering NLP data preprocessing, intent classification, and API integration.",
+        "Evaluated, benchmarked, and verified test cases for ML models across real-world datasets in an Agile workflow.",
+        "Used Git version control to manage repositories and document software deployment configurations."
+      ],
+      "keywords": [
+        "NLP",
+        "chatbot",
+        "intent classification",
+        "Agile",
+        "Git",
+        "model benchmarking"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Personality Assessment System",
+      "tech_stack": "Tech Stack: Python, XGBoost, Flask, React",
+      "dates": "2025",
+      "bullets": [
+        "Built an XGBoost-based personality classification system using 25 user responses.",
+        "Developed a Flask API and React frontend for real-time personality prediction."
+      ],
+      "keywords": [
+        "Python",
+        "XGBoost",
+        "Flask",
+        "React",
+        "machine learning",
+        "classification"
+      ]
+    },
+    {
+      "name": "X-Ray Enhancement",
+      "tech_stack": "Tech Stack: Python, PyTorch, GANs, ESRGAN, MS-SSIM",
+      "dates": "2025",
+      "bullets": [
+        "Developed an ESRGAN-based GAN pipeline for super-resolution of chest X-rays using synthetic degradation.",
+        "Designed a Clinical Loss combining L1, MS-SSIM, and Sobel Edge Loss to preserve diagnostic features."
+      ],
+      "keywords": [
+        "PyTorch",
+        "GANs",
+        "ESRGAN",
+        "MS-SSIM",
+        "computer vision",
+        "super-resolution"
+      ]
+    },
+    {
+      "name": "Cognify -- Adaptive Learning Management System",
+      "tech_stack": "Tech Stack: Python, Java Basics, Django, REST APIs",
+      "dates": "2025",
+      "bullets": [
+        "Built a scalable learning web platform implementing dual roadmap generation, AI mentor integration, and interactive modules.",
+        "Documented API endpoints and setup steps in the project README.",
+        "Integrated RESTful Web APIs following standard SDLC practices to connect frontend UI seamlessly with backend predictive models."
+      ],
+      "keywords": [
+        "Python",
+        "Java",
+        "Django",
+        "REST APIs",
+        "SDLC",
+        "LMS",
+        "AI mentor"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Programming in Java (Elite, 75%)",
+      "issuer": "NPTEL, IIT Kharagpur",
+      "dates": "2025",
+      "keywords": [
+        "Java",
+        "OOP",
+        "NPTEL",
+        "IIT Kharagpur"
+      ],
+      "description": "NPTEL, IIT Kharagpur, 2025"
+    },
+    {
+      "title": "AI/ML Internship Certification",
+      "issuer": "IBM SkillsBuild",
+      "dates": "Aug 2024",
+      "keywords": [
+        "AI",
+        "machine learning",
+        "internship",
+        "IBM"
+      ],
+      "description": "IBM SkillsBuild, Aug 2024"
+    },
+    {
+      "title": "SAP Analytics Cloud -- Data Modeling & Data Storytelling",
+      "issuer": "SAP Learning",
+      "dates": "Feb 2026",
+      "keywords": [
+        "SAP",
+        "SAP Analytics Cloud",
+        "data modeling",
+        "data storytelling"
+      ],
+      "description": "SAP Learning, Feb 2026"
+    },
+    {
+      "title": "AI Fluency: Framework & Foundations",
+      "issuer": "Anthropic",
+      "dates": "2026",
+      "keywords": [
+        "AI fluency",
+        "LLM",
+        "frameworks"
+      ],
+      "description": "Anthropic, 2026"
+    },
+    {
+      "title": "Intro to Generative AI",
+      "issuer": "Google",
+      "dates": "",
+      "keywords": [
+        "Generative AI",
+        "Google",
+        "foundations"
+      ],
+      "description": "Google"
+    }
+  ],
+  "skills": {
+    "languages_web": [
+      "Java (Core & OOP)",
+      "Python",
+      "SQL",
+      "HTML/CSS",
+      "RESTful Web APIs"
+    ],
+    "databases_utilities": [
+      "MySQL",
+      "Database Design",
+      "Relational Data Modeling",
+      "Git",
+      "GitHub",
+      "Jupyter Notebooks",
+      "PowerBI"
+    ],
+    "frameworks_libraries": [
+      "Django",
+      "Scikit-learn",
+      "XGBoost",
+      "OpenCV"
+    ],
+    "core_domains": [
+      "Data Cleaning",
+      "Data Modeling",
+      "Predictive Analytics",
+      "GANs",
+      "NLP",
+      "SDLC",
+      "Agile Methodologies",
+      "Manual/Automation Testing Concepts"
+    ]
+  }
+}

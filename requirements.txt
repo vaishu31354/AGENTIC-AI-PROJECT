@@ -1,0 +1,11 @@
+python-telegram-bot[socks]>=21.0
+# Current Google GenAI SDK. `google-generativeai` is end-of-life (Issue 8).
+google-genai>=1.0.0
+google-api-python-client>=2.100.0
+google-auth>=2.23.0
+# Required by bot/drive/google_drive_upload.py for the InstalledAppFlow
+# OAuth consent flow — was missing, so a fresh install crashed on Drive upload.
+google-auth-oauthlib>=1.2.0
+python-dotenv>=1.0.0
+jinja2>=3.1.0
+httpx>=0.27.0

@@ -1,0 +1,126 @@
+%-------------------------------
+% Auto-generated tailored resume — Jinja2 + LaTeX template
+%# Delimiters: VAR for variables, BLOCK for block statements
+%-------------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage[margin=0.45in]{geometry}
+
+\pagestyle{empty}
+\urlstyle{rm}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{3pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-1pt}]
+\titlespacing{\section}{0pt}{4pt}{4pt}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}\par
+  \textbf{#1} \hfill #2 \\
+  \textit{\small#3} \hfill \textit{\small#4}\par
+  \vspace{1pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{1pt}\par
+  \textbf{#1} \hfill \textit{\small#2}\par
+  \vspace{1pt}
+}
+
+\setlist[itemize]{noitemsep, topsep=1pt, parsep=0pt, partopsep=0pt, leftmargin=12pt}
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{center}
+  \textbf{{\LARGE \VAR{personal.name}}} \\ \vspace{2pt}
+  \small \VAR{personal.location} $|$ \VAR{personal.phone} $|$
+  \href{mailto:\VAR{personal.email}}{\VAR{personal.email}} $|$
+  \href{https://\VAR{personal.linkedin}}{\VAR{personal.linkedin}} $|$
+  \href{https://\VAR{personal.github}}{\VAR{personal.github}}
+\end{center}
+
+%-----------Summary-----------------
+\section{Summary}
+\VAR{summary}
+
+%-----------Education-----------------
+\section{Education}
+\BLOCK{for edu in education}
+  \resumeSubheading
+    {\VAR{edu.institution}}{\VAR{edu.location}}
+    {\VAR{edu.degree}}{\VAR{edu.dates}}
+\BLOCK{endfor}
+
+%-----------PUBLICATIONS & RESEARCH-----------------
+\BLOCK{if publications}
+\section{Publications \& Research}
+\BLOCK{for pub in publications}
+  \resumeSubheading
+    {\VAR{pub.venue}}{\VAR{pub.venue_type}}
+    {\VAR{pub.title}}{\VAR{pub.dates}}
+    \begin{itemize}
+\BLOCK{for bullet in pub.bullets}
+      \item \VAR{bullet}
+\BLOCK{endfor}
+    \end{itemize}
+\BLOCK{endfor}
+\BLOCK{endif}
+
+%-----------EXPERIENCE-----------------
+\BLOCK{if experience}
+\section{Experience}
+\BLOCK{for exp in experience}
+  \resumeSubheading
+    {\VAR{exp.company}}{\VAR{exp.location}}
+    {\VAR{exp.title}}{\VAR{exp.dates}}
+    \begin{itemize}
+\BLOCK{for bullet in exp.bullets}
+      \item \VAR{bullet}
+\BLOCK{endfor}
+    \end{itemize}
+\BLOCK{endfor}
+\BLOCK{endif}
+
+%-----------PROJECTS-----------------
+\BLOCK{if projects}
+\section{Projects}
+\BLOCK{for proj in projects}
+  \resumeProjectHeading
+    {\VAR{proj.name}}{\VAR{proj.tech_stack}}
+    \begin{itemize}
+\BLOCK{for bullet in proj.bullets}
+      \item \VAR{bullet}
+\BLOCK{endfor}
+    \end{itemize}
+\BLOCK{endfor}
+\BLOCK{endif}
+
+%----------Certifications-------
+\BLOCK{if certifications}
+\section{Certifications \& Courses}
+  \begin{itemize}
+\BLOCK{for cert in certifications}
+    \item \textbf{\VAR{cert.title}:} \VAR{cert.description}
+\BLOCK{endfor}
+  \end{itemize}
+\BLOCK{endif}
+
+%--------------------Technical Skills-----------------------
+\section{Technical Skills \& Core Competencies}
+  \begin{itemize}
+    \item \textbf{Languages \& Web Tech:} \VAR{skills.languages_web}
+    \item \textbf{Databases \& Utilities:} \VAR{skills.databases_utilities}
+    \item \textbf{Frameworks \& Libraries:} \VAR{skills.frameworks_libraries}
+    \item \textbf{Core Domains:} \VAR{skills.core_domains}
+  \end{itemize}
+
+\end{document}

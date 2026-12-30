@@ -1,0 +1,13 @@
+{
+  "name": "resume-tailor-autoapply",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Puppeteer auto-apply script — fills job application forms with the tailored resume.",
+  "main": "auto_apply.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  }
+}
